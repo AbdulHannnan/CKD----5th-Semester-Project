@@ -1,0 +1,26 @@
+python -m venv myenv
+myenv\Scripts\activate
+
+(starting the env files)
+
+
+
+pip install -r requirements.txt
+
+(install all the requirements with specific version)
+
+
+
+pip install streamlit
+(installing the streamlit enviroment)
+
+
+
+streamlit run streamlit_app.py
+(run the serever on localhost)
+
+
+
+http://localhost:8501
+(localhost)
+
